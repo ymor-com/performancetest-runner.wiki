@@ -1,1 +1,1 @@
-homepage
+This repository is a fork of the ICTU/performance-runner project for commercial use bij Ymor. Direct changes by members of the Ymor.com company are welcome, as well as feature donations form other forks.
