@@ -1,1 +1,0 @@
-This is a fork from ICTU/performancetest-runner for commercial development bij Ymor.
