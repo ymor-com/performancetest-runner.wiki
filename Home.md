@@ -1,1 +1,1 @@
-This repository is a fork of the ICTU/performance-runner project for commercial use bij Ymor. Direct changes by members of the Ymor.com company are welcome, as well as feature donations from other forks. Changes are offered to the originating repository.
+This repository is a fork of the ICTU/performance-runner project for commercial use bij Ymor. Direct changes by members of the Ymor.com company are welcome, as well as feature donations from other forks. Changes will be offered to the originating repository.
